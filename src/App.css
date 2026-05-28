@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0d1520;
+  color: white;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px;
+  background:
+    radial-gradient(circle at top left, rgba(173,216,255,0.25), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(255,210,190,0.18), transparent 30%),
+    linear-gradient(135deg, #091018, #24364f);
+  position: relative;
+  overflow: hidden;
+}
+
+.glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: rgba(255,255,255,0.06);
+  filter: blur(100px);
+  top: -100px;
+  right: -100px;
+  border-radius: 50%;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.card,
+.scoreboard {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 35px;
+  padding: 35px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.brand {
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 16px;
+  border-radius: 18px;
+  border: none;
+  background: rgba(255,255,255,0.12);
+  color: white;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  outline: none;
+  font-size: 15px;
+}
+
+select option {
+  color: black;
+}
+
+label {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+}
+
+.question,
+.song-picker {
+  margin-bottom: 35px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 15px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.buttons button:hover {
+  transform: scale(1.02);
+}
+
+.buttons .active {
+  background: white;
+  color: black;
+}
+
+.submit {
+  width: 100%;
+  padding: 18px;
+  border-radius: 22px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit:hover {
+  transform: scale(1.01);
+}
+
+.success {
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.08);
+  text-align: center;
+}
+
+.success h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.scoreboard h2 {
+  margin-bottom: 10px;
+}
+
+.scoreboard p {
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 25px;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.08);
+  margin-bottom: 15px;
+}
+
+.note {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+
+  .page {
+    padding: 16px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card,
+  .scoreboard {
+    padding: 24px;
+    border-radius: 28px;
+  }
+
+  h1 {
+    font-size: 38px;
+    line-height: 1.1;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  input,
+  select {
+    padding: 18px;
+    font-size: 16px;
+    border-radius: 16px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .buttons button {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .submit {
+    padding: 20px;
+    font-size: 17px;
+  }
+
+  .score-row {
+    padding: 16px;
+  }
+
+  .note {
+    font-size: 14px;
+  }
+}
